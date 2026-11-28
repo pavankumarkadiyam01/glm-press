@@ -1,0 +1,115 @@
+# Seed list of monitored IR / press-release pages.
+#
+# Compiled from the Q3 coverage audit. "audit_missed" = rows the old generic
+# static crawler missed. "audit_class" uses the failure taxonomy from
+# PRESS_CRAWLER_DESIGN.md:
+#   A   - fully JS-rendered list: zero items in served HTML
+#   B   - JS pager / load-more: items on page 1, pagination keeps same URL
+#   C   - filter tabs (year/category), same URL
+#   ok  - solved (static parse already works)
+#   tbd - not yet diagnosed; run the discovery probe to classify
+#
+# config/registry.json is the runtime config. This seed file only supplies
+# NEW domains - `python -m crawler.cli crawl` and `probe` sync missing
+# domains from here into the registry.
+
+domains:
+  - company: Volvo Cars
+    domain: investors.volvocars.com
+    source_url: https://investors.volvocars.com/en/news-and-events/financial-news-press-releases
+    audit_missed: 34
+    audit_class: A
+    audit_status: failing
+    notes: fully client-side rendered list
+
+  - company: Studsvik
+    domain: investors.studsvik.com
+    source_url: https://investors.studsvik.com/en/press-releases
+    audit_missed: 25
+    audit_class: ok
+    audit_status: solved
+
+  - company: AB Volvo
+    domain: www.volvogroup.com
+    source_url: https://www.volvogroup.com/en/news-and-media.html
+    audit_missed: 21
+    audit_class: B
+    audit_status: failing
+    notes: 551 numbered pages; distributed via Cision; RSS exists
+
+  - company: Hoodin
+    domain: investors.hoodin.com
+    source_url: https://investors.hoodin.com/ir-news
+    audit_missed: 19
+    audit_class: B
+    audit_status: failing
+    notes: numbered pager [1-5]
+
+  - company: Safello
+    domain: safello.com
+    source_url: https://safello.com/investors/press
+    audit_missed: 16
+    audit_class: C
+    audit_status: failing
+    notes: year filter tabs, same URL
+
+  - company: SKF
+    domain: www.skf.com
+    source_url: https://www.skf.com/us/newsroom/press-releases
+    audit_missed: 16
+    audit_class: ok
+    audit_status: solved
+
+  - company: Boliden
+    domain: investors.boliden.com
+    source_url: https://investors.boliden.com/en/reports-and-presentations/press-releases
+    audit_missed: 15
+    audit_class: ok
+    audit_status: solved
+
+  - company: Qiiwi
+    domain: qiiwi.com
+    source_url: https://qiiwi.com/press-releases
+    audit_missed: 12
+    audit_class: B
+    audit_status: failing
+    notes: pager shows "Page 1 of 27"; likely WordPress
+
+  - company: VNV Global
+    domain: vnv.global
+    source_url: https://vnv.global/investor-relations/press-releases
+    audit_missed: 12
+    audit_class: tbd
+    audit_status: failing
+    notes: likely WordPress
+
+  - company: Balco
+    domain: balcogroup.se
+    source_url: https://balcogroup.se/en/press
+    audit_missed: 11
+    audit_class: B
+    audit_status: failing
+    notes: script pager - li items with no href, 19 pages x 10, URL never changes
+
+  - company: Verisure
+    domain: www.verisure.com
+    source_url: https://www.verisure.com/financial-results-reports-and-presentations
+    audit_missed: 11
+    audit_class: tbd
+    audit_status: failing
+
+  - company: Hybricon
+    domain: hybricon.se
+    source_url: https://hybricon.se/ir-media
+    audit_missed: 10
+    audit_class: tbd
+    audit_status: failing
+    notes: likely WordPress
+
+  - company: Holmen
+    domain: www.holmen.com
+    source_url: https://www.holmen.com/en/Newsroom/press/press-releases
+    audit_missed: 10
+    audit_class: B
+    audit_status: failing
+    notes: Optimizely/EPiServer AJAX pager

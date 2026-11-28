@@ -1,0 +1,15 @@
+# --- Core runtime -----------------------------------------------------------
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+pydantic>=2.6
+python-dateutil>=2.9
+PyYAML>=6.0
+
+# --- Tier 2 browser fallback + discovery probe ------------------------------
+# Chromium itself is installed separately:
+#   playwright install chromium
+playwright>=1.44
+
+# --- Dev / tests ------------------------------------------------------------
+pytest>=8.0

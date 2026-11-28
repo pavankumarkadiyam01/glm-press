@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "updated": "2026-11-27T00:00:00Z",
+  "domains": [
+    {
+      "domain": "investors.volvocars.com",
+      "company": "Volvo Cars",
+      "source_url": "https://investors.volvocars.com/en/news-and-events/financial-news-press-releases",
+      "mode": "browser",
+      "notes": "class A: fully client-side rendered; no data API known yet - Tier 2 Playwright; re-run probe if an API appears"
+    },
+    {
+      "domain": "investors.studsvik.com",
+      "company": "Studsvik",
+      "source_url": "https://investors.studsvik.com/en/press-releases",
+      "mode": "static",
+      "notes": "solved pre-project (audit missed 25)"
+    },
+    {
+      "domain": "www.volvogroup.com",
+      "company": "AB Volvo",
+      "source_url": "https://www.volvogroup.com/en/news-and-media.html",
+      "mode": "unknown",
+      "notes": "class B: 551 numbered pages; Cision wire; RSS exists - run probe"
+    },
+    {
+      "domain": "investors.hoodin.com",
+      "company": "Hoodin",
+      "source_url": "https://investors.hoodin.com/ir-news",
+      "mode": "unknown",
+      "notes": "class B: numbered pager [1-5] - run probe"
+    },
+    {
+      "domain": "safello.com",
+      "company": "Safello",
+      "source_url": "https://safello.com/investors/press",
+      "mode": "unknown",
+      "notes": "class C: year filter tabs, same URL - run probe"
+    },
+    {
+      "domain": "www.skf.com",
+      "company": "SKF",
+      "source_url": "https://www.skf.com/us/newsroom/press-releases",
+      "mode": "static",
+      "notes": "solved pre-project (audit missed 16)"
+    },
+    {
+      "domain": "investors.boliden.com",
+      "company": "Boliden",
+      "source_url": "https://investors.boliden.com/en/reports-and-presentations/press-releases",
+      "mode": "static",
+      "notes": "solved pre-project (audit missed 15)"
+    },
+    {
+      "domain": "qiiwi.com",
+      "company": "Qiiwi",
+      "source_url": "https://qiiwi.com/press-releases",
+      "mode": "unknown",
+      "notes": "class B: 'Page 1 of 27' pager; likely WordPress - probe confirms wp-json"
+    },
+    {
+      "domain": "vnv.global",
+      "company": "VNV Global",
+      "source_url": "https://vnv.global/investor-relations/press-releases",
+      "mode": "unknown",
+      "notes": "likely WordPress - run probe"
+    },
+    {
+      "domain": "balcogroup.se",
+      "company": "Balco",
+      "source_url": "https://balcogroup.se/en/press",
+      "mode": "unknown",
+      "notes": "class B: script pager (li, no href, 19 pages x 10, URL never changes) - run probe"
+    },
+    {
+      "domain": "www.verisure.com",
+      "company": "Verisure",
+      "source_url": "https://www.verisure.com/financial-results-reports-and-presentations",
+      "mode": "unknown",
+      "notes": "not yet classified - run probe"
+    },
+    {
+      "domain": "hybricon.se",
+      "company": "Hybricon",
+      "source_url": "https://hybricon.se/ir-media",
+      "mode": "unknown",
+      "notes": "likely WordPress - run probe"
+    },
+    {
+      "domain": "www.holmen.com",
+      "company": "Holmen",
+      "source_url": "https://www.holmen.com/en/Newsroom/press/press-releases",
+      "mode": "unknown",
+      "notes": "class B: Optimizely/EPiServer AJAX pager - run probe"
+    }
+  ]
+}

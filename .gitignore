@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+
+# Raw response archive - large, reproducible, never needed in git
+# (CSV output under data/csv/ IS tracked; raw mirrors it per domain)
+data/raw/
+examples/data/raw/
