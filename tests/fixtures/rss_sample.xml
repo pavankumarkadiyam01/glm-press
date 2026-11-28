@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Northmet news</title>
+    <link>https://northmet.example/press</link>
+    <description>Northmet press releases</description>
+    <item>
+      <title>Northmet annual report 2024 published</title>
+      <link>https://northmet.example/press/annual-report-2024-rss</link>
+      <pubDate>Thu, 06 Mar 2025 08:00:00 +0100</pubDate>
+      <description>The annual report is now available in the investor library.</description>
+    </item>
+    <item>
+      <title>Northmet wins supply contract with European manufacturer</title>
+      <link>https://northmet.example/press/supply-contract-rss</link>
+      <pubDate>Wed, 12 Feb 2025 07:30:00 +0100</pubDate>
+      <description>A three-year contract covering component supply.</description>
+    </item>
+    <item>
+      <title>Northmet interim report Q4 2024</title>
+      <link>https://northmet.example/press/interim-q4-2024-rss</link>
+      <pubDate>Fri, 24 Jan 2025 06:00:00 +0100</pubDate>
+      <description>Quarterly report with stable margins.</description>
+    </item>
+    <item>
+      <title>Northmet appoints new board member</title>
+      <link>https://northmet.example/press/new-board-member-rss</link>
+      <pubDate>Mon, 02 Dec 2024 09:00:00 +0100</pubDate>
+      <description>The board welcomes a new independent member.</description>
+    </item>
+    <item>
+      <title>Northmet renews sustainability targets</title>
+      <link>https://northmet.example/press/sustainability-targets-rss</link>
+      <pubDate>Tue, 15 Oct 2024 08:00:00 +0200</pubDate>
+      <description>New 2030 targets approved by the board.</description>
+    </item>
+  </channel>
+</rss>

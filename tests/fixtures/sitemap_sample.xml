@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://northmet.example/press/annual-report-2024</loc>
+    <lastmod>2025-03-06</lastmod>
+  </url>
+  <url>
+    <loc>https://northmet.example/press/interim-report-q1-2025</loc>
+    <lastmod>2025-04-29</lastmod>
+  </url>
+  <url>
+    <loc>https://northmet.example/press/supply-contract-europe</loc>
+    <lastmod>2025-02-12</lastmod>
+  </url>
+  <url>
+    <loc>https://northmet.example/press/capital-markets-day</loc>
+    <lastmod>2025-01-15</lastmod>
+  </url>
+  <url>
+    <loc>https://northmet.example/press/sustainability-targets-2030</loc>
+    <lastmod>2024-10-15</lastmod>
+  </url>
+  <url>
+    <loc>https://northmet.example/about/company-overview</loc>
+    <lastmod>2024-01-10</lastmod>
+  </url>
+  <url>
+    <loc>https://northmet.example/products/components</loc>
+    <lastmod>2024-02-11</lastmod>
+  </url>
+  <url>
+    <loc>https://northmet.example/careers/open-positions</loc>
+    <lastmod>2024-06-01</lastmod>
+  </url>
+</urlset>

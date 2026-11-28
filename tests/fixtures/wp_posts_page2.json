@@ -1,0 +1,42 @@
+[
+  {
+    "id": 11,
+    "date_gmt": "2024-10-08T07:00:00",
+    "link": "https://presswire.example/press/capital-markets-day-2024",
+    "title": {"rendered": "Presswire capital markets day 2024 presentations"},
+    "content": {"rendered": "<p>Presentations and the recording from the capital markets day are now available.</p>"},
+    "excerpt": {"rendered": "CMD material published."}
+  },
+  {
+    "id": 12,
+    "date_gmt": "2024-09-19T06:30:00",
+    "link": "https://presswire.example/press/interim-report-july-september-2024",
+    "title": {"rendered": "Presswire interim report July-September 2024"},
+    "content": {"rendered": "<p>Order intake remained strong in the quarter with a book-to-bill above one.</p>"},
+    "excerpt": {"rendered": "Q3 interim report published."}
+  },
+  {
+    "id": 13,
+    "date_gmt": "2024-08-26T09:15:00",
+    "link": "https://presswire.example/press/new-service-centre-gothenburg",
+    "title": {"rendered": "Presswire opens new service centre in Gothenburg"},
+    "content": {"rendered": "<p>The 2,000 square metre centre will employ 35 engineers from January 2025.</p>"},
+    "excerpt": {"rendered": "New service centre opened."}
+  },
+  {
+    "id": 14,
+    "date_gmt": "2024-06-27T07:30:00",
+    "link": "https://presswire.example/press/interim-report-april-june-2024",
+    "title": {"rendered": "Presswire interim report April-June 2024"},
+    "content": {"rendered": "<p>Sales grew in all regions and the operating margin reached 10.8%.</p>"},
+    "excerpt": {"rendered": "Q2 interim report published."}
+  },
+  {
+    "id": 15,
+    "date_gmt": "2024-05-14T08:45:00",
+    "link": "https://presswire.example/press/agm-2024-approved-dividend",
+    "title": {"rendered": "Presswire AGM 2024 approves dividend and board"},
+    "content": {"rendered": "<p>The annual general meeting approved the proposed dividend of 1.25 per share.</p>"},
+    "excerpt": {"rendered": "AGM decisions published."}
+  }
+]

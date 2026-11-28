@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "date_gmt": "2025-05-02T07:00:00",
+    "link": "https://presswire.example/press/new-chief-executive-officer",
+    "title": {"rendered": "Presswire appoints new Chief Executive Officer"},
+    "content": {"rendered": "<p>The board of Presswire AB has appointed a new Chief Executive Officer effective from 1 June 2025. The full statement is available in the press room.</p>"},
+    "excerpt": {"rendered": "The board has appointed a new CEO."}
+  },
+  {
+    "id": 2,
+    "date_gmt": "2025-04-15T06:30:00",
+    "link": "https://presswire.example/press/interim-report-january-march-2025",
+    "title": {"rendered": "Presswire interim report January-March 2025"},
+    "content": {"rendered": "<p>Net sales increased 8% year over year. Operating margin improved to 11.2%. Full interim report attached.</p>"},
+    "excerpt": {"rendered": "Net sales increased 8%."}
+  },
+  {
+    "id": 3,
+    "date_gmt": "2025-03-28T12:00:00",
+    "link": "https://presswire.example/press/framework-agreement-nordic-energy",
+    "title": {"rendered": "Presswire secures framework agreement with Nordic energy group"},
+    "content": {"rendered": "<p>The four-year agreement covers connectivity services across twelve sites in the Nordics.</p>"},
+    "excerpt": {"rendered": "Four-year framework agreement signed."}
+  },
+  {
+    "id": 4,
+    "date_gmt": "2025-03-03T08:15:00",
+    "link": "https://presswire.example/press/annual-report-2024",
+    "title": {"rendered": "Presswire annual report 2024 published"},
+    "content": {"rendered": "<p>The annual report including sustainability disclosures is now available for download.</p>"},
+    "excerpt": {"rendered": "Annual report now available."}
+  },
+  {
+    "id": 5,
+    "date_gmt": "2025-02-17T07:45:00",
+    "link": "https://presswire.example/press/completes-acquisition",
+    "title": {"rendered": "Presswire completes acquisition of regional service provider"},
+    "content": {"rendered": "<p>The acquisition adds 40 service engineers and strengthens the northern market position.</p>"},
+    "excerpt": {"rendered": "Acquisition completed today."}
+  },
+  {
+    "id": 6,
+    "date_gmt": "2025-01-30T13:20:00",
+    "link": "https://presswire.example/press/notice-annual-general-meeting",
+    "title": {"rendered": "Presswire publishes notice of annual general meeting"},
+    "content": {"rendered": "<p>The annual general meeting will be held on 25 April 2025 in Stockholm.</p>"},
+    "excerpt": {"rendered": "AGM notice published."}
+  },
+  {
+    "id": 7,
+    "date_gmt": "2025-01-09T09:00:00",
+    "link": "https://presswire.example/press/innovation-award-connectivity",
+    "title": {"rendered": "Presswire wins innovation award for connectivity platform"},
+    "content": {"rendered": "<p>The jury highlighted the platform's real-time analytics and open architecture.</p>"},
+    "excerpt": {"rendered": "Innovation award won."}
+  },
+  {
+    "id": 8,
+    "date_gmt": "2024-12-12T06:00:00",
+    "link": "https://presswire.example/press/interim-report-full-year-2024",
+    "title": {"rendered": "Presswire interim report full year 2024"},
+    "content": {"rendered": "<p>Full-year net sales grew 6% and the board proposes a dividend of 1.50 per share.</p>"},
+    "excerpt": {"rendered": "Full year report published."}
+  },
+  {
+    "id": 9,
+    "date_gmt": "2024-11-21T10:30:00",
+    "link": "https://presswire.example/press/strategic-partnership-baltics",
+    "title": {"rendered": "Presswire signs strategic partnership in the Baltics"},
+    "content": {"rendered": "<p>The partnership covers distribution and first-line support in Estonia, Latvia and Lithuania.</p>"},
+    "excerpt": {"rendered": "Baltic partnership signed."}
+  },
+  {
+    "id": 10,
+    "date_gmt": "2024-10-30T08:00:00",
+    "link": "https://presswire.example/press/launches-analytics-module",
+    "title": {"rendered": "Presswire launches next-generation analytics module"},
+    "content": {"rendered": "<p>The module delivers anomaly detection for industrial sensor networks.</p>"},
+    "excerpt": {"rendered": "New analytics module launched."}
+  }
+]
