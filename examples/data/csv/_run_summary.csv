@@ -1,0 +1,4 @@
+﻿"collected_at","domain","company","expected","found","missed","tier","tiers"
+"2026-11-26T21:30:39+00:00","northmet.example","Northmet AB (demo)","15","15","0","static","static:15;embedded:0;xhr:0;wire:0"
+"2026-11-26T21:30:39+00:00","voltaria.example","Voltaria AB (demo)","30","30","0","embedded","static:0;embedded:30;xhr:0;wire:0"
+"2026-11-26T21:30:39+00:00","presswire.example","Presswire AB (demo)","15","15","0","api","api:15"
