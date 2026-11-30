@@ -6,6 +6,7 @@ expectation (``expected_total``) and runtime health. The discovery probe
 writes it; ``crawl`` reads and updates it.
 """
 from __future__ import annotations
+
 import json
 from pathlib import Path
 from typing import Optional
